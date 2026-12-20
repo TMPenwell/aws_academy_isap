@@ -1,7 +1,5 @@
 # Guided Notes: Amazon S3
 
-Dec 20, 2026 · @Tasha
-
 Answer every question using the official Amazon S3 User Guide. You can complete these notes on your own or in class.
 
 ## Context: Why learn S3?
